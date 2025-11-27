@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="actor-card" id="card">
+        <img src="https://i.pinimg.com/736x/e3/b8/ce/e3b8cebc4a24d7d86095bc1fd46cfa56.jpg" alt="Фото Хан">
+        <h2>Han Jisung</h2>
+        <p>Учасник гурту Stray Kids
+            Han from Stray Kids (SKZ), born Han Ji Sung, is a rapper, singer, songwriter, and producer known for his
+            role in the group and its subunit 3RACHA. He was born on September 14, 2000, in Incheon, South Korea.
+        </p>
+    </div>
+    <script>
+        const card = document.getElementById("card");
+        const body = document.body;
+        card.addEventListener("mouseenter", () => {
+            body.style.backgroundColor = "#2a1a44";
+        });
+        card.addEventListener("mouseleave", () => {
+            body.style.backgroundColor = "#111";
+        });</script>
+</body>
+
+</html>
